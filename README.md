@@ -16,15 +16,7 @@ The project helps answer questions such as:
 - How do compensation, engagement, absence history, and role information relate to turnover?
 - Which employees fall into higher-risk groups that may need attention?
 
-## What’s Included
-
-- A full notebook walkthrough in [notebooks/HR_Attrition_Analysis.ipynb](notebooks/HR_Attrition_Analysis.ipynb)
-- Modular Python scripts in [src/](src)
-- Saved outputs and charts in [assets/](assets)
-- Reusable trained artifacts in [models/](models)
-- The source dataset in [data/](data)
-
-## Project Structure
+## Repository Contents
 
 ```text
 hr_attrition_project/
@@ -37,13 +29,11 @@ hr_attrition_project/
 │   ├── eda.py
 │   ├── model_training.py
 │   ├── risk_segmentation.py
-│   ├── predict.py
-│   └── test_predict_example.py
-├── models/
-├── reports/
+│   └── predict.py
 ├── assets/
 ├── requirements.txt
-├── PROJECT_SHOWCASE.md
+├── LICENSE
+├── .gitignore
 └── README.md
 ```
 
@@ -83,7 +73,7 @@ Or open the notebook for the full walkthrough:
 jupyter notebook notebooks/HR_Attrition_Analysis.ipynb
 ```
 
-## Key Outputs
+## Outputs
 
 - EDA charts showing attrition trends across salary, engagement, department, and demographics
 - Model comparison results for several classification approaches
